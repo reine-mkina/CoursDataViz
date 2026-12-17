@@ -21,7 +21,7 @@ La sélection finale contient 218 pays et territoires.
 ## 3. Présentation et interprétation des visualisations
 
 ### Graphique 1 : Émissions totales de CO₂
-
+![](G1.png)
 Ce graphique présente les 10 pays et territoires ayant les émissions totales les plus élevées en 2023.
 
 La Chine arrive en première position avec 12 303,09 millions de tonnes de CO₂, devant les États-Unis et l'Inde.
@@ -29,7 +29,7 @@ La Chine arrive en première position avec 12 303,09 millions de tonnes de CO₂
 Cette représentation met en évidence les pays qui contribuent le plus aux émissions mondiales en volume total.
 
 ### Graphique 2 : Émissions de CO₂ par habitant
-
+![](G2.png)
 Ce graphique présente les 10 pays et territoires ayant les émissions par habitant les plus élevées en 2023.
 
 Le Qatar arrive en première position avec 32,84 tonnes de CO₂ par habitant, devant Bahreïn et Brunei.
@@ -63,6 +63,8 @@ Les visualisations respectent plusieurs principes GoldenViz :
 - **Règle 12 – Trier les barres catégorielles :** les résultats sont classés par ordre décroissant.
 - **Règle 17 – Échelle appropriée :** les axes commencent à zéro pour éviter d'exagérer les écarts.
 - **Règle 18 – Type de graphique :** les barres horizontales facilitent la comparaison.
+![](G1.1.png)
+![](G2.2.png)
 
 La version finale des graphiques comporte également l'ajout de la source des données afin d'identifier leur origine.
 
